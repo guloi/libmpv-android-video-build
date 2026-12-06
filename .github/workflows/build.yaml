@@ -90,7 +90,7 @@ jobs:
           tag_name: libmpv-latest
           name: libmpv latest
           body: |
-            PiliNara 自动拉取的最新 libmpv 构建。
+            Piliruao 自动拉取的最新 libmpv 构建。
             提交：${{ github.sha }}
           make_latest: true
           overwrite_files: true
